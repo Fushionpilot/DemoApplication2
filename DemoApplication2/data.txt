@@ -1,0 +1,8 @@
+email: mdmam
+login: dada
+password: 123123
+-------------------
+email: mdmameqwe
+login: dadaeqweq
+password: 123123eee
+-------------------
